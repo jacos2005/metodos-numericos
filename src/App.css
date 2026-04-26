@@ -1,0 +1,23 @@
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.card img {
+  height: 180px;
+  object-fit: cover;
+}
+h3 {
+  font-weight: 600;
+}
+
+hr {
+  opacity: 0.2;
+}

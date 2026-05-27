@@ -1,5 +1,3 @@
-export function NoEncontrado(){
-  return (
-      <h1>NoEncontrado Component</h1>
-  );
-};
+export function NoEncontrado() {
+  return <h1>No Encontrado Component</h1>;
+}
